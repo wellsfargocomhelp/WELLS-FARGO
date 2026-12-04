@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#b51e2b">
+<title>Banking Support Links | Independent Wells Fargo Resource Directory</title>
+<style>
+:root{--red:#bb2030;--gold:#ffcb26;--ink:#171717;--purple:#644895;--line:#d5d2d2;--header-h:100px;--drawer-top:100px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}body.menu-open{overflow:hidden}
+[hidden]{display:none!important}a{color:var(--purple);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #246bd7;outline-offset:3px}
+.notice{background:#fff4d5;border-bottom:1px solid #e5d39c;padding:9px 16px;text-align:center;font-size:12px;line-height:1.4;color:#3a3024}.notice strong{font-weight:800}
+.header{height:var(--header-h);background:var(--red);border-bottom:6px solid var(--gold);padding:0 max(4%,calc((100vw - 1160px)/2));display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50;color:#fff}
+.header::before{content:"";position:absolute;inset:0;background:transparent;pointer-events:none;transition:background .15s}.menu-open .header::before{background:#0003}
+.brand{font-weight:700;font-size:clamp(16px,3.9vw,28px);font-family:Georgia,serif;letter-spacing:.2px;color:#fff;position:relative;z-index:1;line-height:1.12}.brand small{display:block;font:700 9px Arial,sans-serif;letter-spacing:1px;margin-top:5px}.header-actions{display:flex;align-items:center;gap:clamp(7px,2.4vw,19px);position:relative;z-index:2}.signon{background:#fff;color:#232323;padding:15px 22px;border-radius:28px;font-size:clamp(15px,3.2vw,20px);font-weight:700;white-space:nowrap}.signon:hover{text-decoration:none;background:#f6f6f6}
+.menu-toggle{width:63px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 0;border:0;background:transparent;color:#fff;cursor:pointer;touch-action:manipulation}.hamburger{font-size:42px;font-weight:300;line-height:39px}.menu-caption{font-size:13px;line-height:21px;letter-spacing:.5px}
+.scrim{position:fixed;inset:var(--drawer-top) 0 0;background:rgba(0,0,0,.44);z-index:40;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}.menu-open .scrim{visibility:visible;opacity:1}
+.drawer{position:fixed;right:0;top:var(--drawer-top);height:calc(100dvh - var(--drawer-top));width:min(85vw,590px);background:#e5e1e1;z-index:45;transform:translateX(103%);visibility:hidden;transition:transform .22s ease,visibility .22s;overflow:auto;overscroll-behavior:contain;box-shadow:-5px 5px 16px #0002}.menu-open .drawer{transform:translateX(0);visibility:visible}
+.drawer-search{height:73px;padding:0 19px;background:#fff;border-bottom:3px solid #f7c422;display:flex;align-items:center;gap:14px}.glass{font-size:30px;color:#555;line-height:1}.drawer-search input{min-width:0;width:100%;border:0;outline:0;font:inherit;font-size:22px;color:#333}.drawer-search input::placeholder{color:#555;opacity:1}
+.nav-item{display:block;padding:22px 22px;background:#fff;border-bottom:1px solid #c7bfbf;color:#302c2c;font-size:clamp(16px,2.8vw,21px);font-weight:700;line-height:1.25}.nav-item.selected{background:#ffca1b;border-bottom:0}.nav-item.sub{background:#e5e1e1;border-bottom:0;font-weight:400;padding:20px 22px;font-size:18px}.nav-item:hover,.nav-item:focus-visible{background:#fff2bb;text-decoration:none}.nav-item.selected:hover{background:#ffdb59}.no-results{display:none;padding:18px;color:#333;background:#fff}
+.wrap{max-width:1160px;margin:auto}.breadcrumb{font-size:17px;margin:22px 4% 0}.breadcrumb a{color:#2c2c2c}.page-title{font-size:clamp(30px,5.2vw,46px);font-weight:400;margin:23px 4% 18px}.hero{height:215px;background:radial-gradient(circle at 50% 110%,#ffebb4 0 30%,transparent 31%),#fff7df;display:flex;align-items:center;justify-content:center;overflow:hidden}.illustration{display:flex;align-items:center;gap:13px;opacity:.92}.figure{width:80px;height:94px;background:#8250a6;border-radius:40px 40px 8px 8px;position:relative;margin-top:72px}.figure::before{content:"";position:absolute;width:46px;height:46px;top:-28px;left:17px;border-radius:45%;background:#ad6925;box-shadow:0 -10px #2d211f}.figure.right{background:#753071}.bulb{font-size:94px;filter:drop-shadow(0 3px 5px #ffd66c)}
+.intro{min-height:172px;margin:-34px 4% 35px;position:relative;border-radius:18px;background:#f7f7f7;text-align:center;padding:36px 12px 26px;font-size:clamp(26px,5vw,48px);font-weight:300;color:#413737;line-height:1.22}.intro:before{content:"";width:120px;height:3px;background:#f2c74e;position:absolute;top:22px;left:50%;transform:translateX(-50%)}
+.topics{padding:0 4% 70px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}.topic{padding:29px 26px;min-height:184px;background:#fff;border:1px solid #e9e9e9;border-radius:18px;box-shadow:0 3px 12px #0002}.topic h2{font-size:clamp(22px,3.5vw,31px);line-height:1.2;margin:0 0 32px;font-weight:700}.topic a{font-size:20px;font-weight:500}.topic a:hover{text-decoration:underline}
+.info-section{padding:46px 4%}.info-section h2{font-size:clamp(29px,4vw,42px);font-weight:400;margin:0 0 18px}.info-section p{font-size:17px;line-height:1.55}.fargo{background:linear-gradient(125deg,#f5e4e8,#e9d4f1)}.fargo-examples{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0}.example{background:#fff;border-radius:18px;padding:21px;box-shadow:0 3px 11px #0001;flex:1;min-width:190px}.fargo a,.connections a{font-weight:700}.connections-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}.connections article{border:1px solid #e9e9e9;background:#fbfbfb;padding:24px;border-radius:16px}.connections h3{font-size:23px;margin:0 0 15px}
+footer{background:#fff;padding:38px max(4%,calc((100vw - 1100px)/2));font-size:15px;line-height:1.58;color:#333}.risk{border:2px solid #222;background:#fff;padding:24px 22px;margin:0 -4vw 28px}.risk h3{margin:0 0 20px;font-size:21px;line-height:1.35;font-weight:800;color:#111}.risk ul{padding-left:30px;margin:0}.risk li{font-size:20px;line-height:1.6;font-weight:800;color:#111;padding-left:4px;margin-bottom:12px}.risk li:last-child{margin-bottom:0}.risk + p{font-size:17px;line-height:1.55;margin:26px 0 30px}.feedback{border-top:1px solid #dedede;border-bottom:1px solid #dedede;padding:17px 2px;font-size:16px;margin:24px -4vw}.feedback a{text-decoration:underline;font-weight:700}.footlinks{display:flex;flex-wrap:wrap;gap:15px 22px;border-top:1px solid #ddd;padding-top:22px;margin-top:30px}.footlinks a{font-size:13px}.footer-warning{font-weight:700;color:#653014}
+@media(max-width:650px){:root{--header-h:100px;--drawer-top:100px}.header{padding:0 4%}.signon{padding:13px 17px}.brand{font-size:clamp(16px,5vw,25px)}.menu-toggle{width:54px}.hamburger{font-size:39px}.menu-caption{font-size:12px}.topics{grid-template-columns:1fr;gap:31px}.topic{min-height:190px;padding:26px 22px}.topic h2{font-size:27px;margin-bottom:32px}.connections-grid{grid-template-columns:1fr}.intro{margin-top:-28px}.drawer{width:85vw}.hero{height:205px}.info-section{padding:38px 4%}}
+@media(max-width:390px){.brand{font-size:16px}.brand small{font-size:8px}.header-actions{gap:7px}.signon{font-size:15px;padding:12px}.drawer{width:88vw}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
+/* Fargo section: full-width illustration with a separate white content panel. */
+.fargo{background:#fff;padding:0 0 58px!important;overflow:hidden}
+.fargo-visual{height:260px;background:linear-gradient(105deg,#d3aab6 0%,#b989b3 55%,#dcb2d4 100%);position:relative;overflow:hidden;display:flex;justify-content:center;align-items:flex-end}
+.fargo-visual:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 20%,#fff5,transparent 42%)}
+.mock-phone{width:155px;height:260px;position:relative;background:#fbfbfb;border:5px solid #eee;border-bottom:0;border-radius:27px 27px 0 0;box-shadow:0 8px 26px #5f37644a;padding:15px 8px;font-size:9px;overflow:hidden}
+.mock-phone.one{transform:translate(23px,44px) rotate(-2deg);z-index:1}
+.mock-phone.two{transform:translate(-5px,20px) rotate(3deg);z-index:2}
+.phone-speaker{width:36px;height:4px;border-radius:5px;background:#d5d5d5;margin:0 auto 16px}
+.phone-head{font-weight:bold;color:#53434f;margin-bottom:16px}.phone-input{background:#f4f0f9;border-radius:6px;padding:9px 5px;color:#514963;margin:0 0 10px}
+.phone-question{color:#615777;border-bottom:1px solid #efefef;padding:8px 0}.phone-chart{width:92px;height:92px;border-radius:50%;margin:10px auto;background:conic-gradient(#7651a6 0 39%,#e19eaa 39% 61%,#e9e4eb 61% 71%,#9c8fca 71% 100%);display:grid;place-items:center}.phone-chart:before{content:"";width:56px;height:56px;border-radius:50%;background:#fff;position:absolute}.phone-chart span{z-index:1;font-size:8px;color:#444}
+.fargo-content{padding:46px max(4%,calc((100vw - 750px)/2)) 0;text-align:center}
+.fargo-content h2{font-weight:400;font-size:clamp(31px,6vw,46px);margin:0 0 28px}
+.fargo-content p{font-size:clamp(18px,3.1vw,23px);line-height:1.46;margin:0 auto 22px;max-width:630px}
+.fargo-prompts{margin:14px auto 40px;padding-left:28px;max-width:610px;text-align:left;font-size:clamp(17px,3.1vw,22px);line-height:1.75}
+.fargo-prompts li{padding-left:5px;margin-bottom:5px}
+.fargo-button{display:block;text-align:center;max-width:630px;margin:auto;padding:13px 20px;border-radius:100px;border:1.5px solid #4b4141;background:#fff;color:#302929;font-size:20px;font-weight:700;text-decoration:none}
+.fargo-button:hover{background:#f7f2f8;text-decoration:none}
+@media(max-width:650px){.fargo-visual{height:235px}.fargo-content{padding-top:44px}.fargo-prompts{line-height:1.6}}
+
+/* Illustrated contact options — medium-size icons and balanced cards */
+.connections{padding-top:45px;padding-bottom:64px}
+.connections-heading{text-align:center;margin:0 auto 32px}
+.connections-heading h2{font-weight:300;line-height:1.25;font-size:clamp(30px,4.6vw,42px);margin:16px 0 0}
+.section-gold-line{display:block;height:3px;width:94px;background:#f4cd62;margin:0 auto}
+.connections-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch;margin-top:34px}
+.connections .connection-card{background:#fff;border:1px solid #ebebeb;border-radius:17px;box-shadow:0 3px 11px #0000001a;padding:26px 22px 31px;min-width:0;display:flex;flex-direction:column}
+.connection-image{height:165px;display:flex;justify-content:center;align-items:center;margin-bottom:24px}
+.connection-image svg{max-width:100%;height:150px;width:175px}
+.connections .connection-card h3{font-size:clamp(21px,2.7vw,27px);line-height:1.2;margin:0 0 16px}
+.connections .connection-card p{font-size:17px;line-height:1.5;margin:0 0 26px}
+.connections .connection-card a{font-size:17px;margin-top:auto}
+.mobile-only{display:none}
+@media(max-width:720px){.connections{padding:44px 4% 67px}.connections-heading{margin-bottom:40px}.connections-heading h2{font-size:clamp(30px,7vw,38px)}.connections-grid{grid-template-columns:1fr;gap:26px}.connections .connection-card{padding:28px 23px 33px;min-height:365px}.connection-image{height:158px;margin-bottom:20px}.connection-image svg{width:170px;height:145px}.connections .connection-card h3{font-size:25px}.connections .connection-card p{font-size:18px;margin-bottom:34px}.connections .connection-card a{font-size:18px}.mobile-only{display:inline}}
+
+/* Footer typography and colors adjusted to the compact reference layout. */
+footer{background:#fff;padding:0 max(4%,calc((100vw - 1100px)/2)) 0;font-size:14px;line-height:1.55;color:#292929}
+footer > p{font-size:14px;line-height:1.55;margin:0 0 22px}
+footer > p:first-of-type{padding-top:6px}
+footer .feedback{display:flex;align-items:center;gap:5px;flex-wrap:wrap;border-top:1px solid #ddd;border-bottom:1px solid #ddd;margin:28px -4vw 24px;padding:12px 4vw;font-size:14px;line-height:1.4}
+footer .feedback::before{content:'✎';font-size:20px;color:#696969;margin-right:4px}
+footer .feedback a{color:#634887;text-decoration:underline}
+footer .footnote{padding:0 0 0 22px;position:relative;margin-bottom:25px}
+footer .footnote::before{content:'1.';position:absolute;left:0;top:0}
+footer .reference-id{font-size:14px;margin:22px 0}
+footer .footer-legal{background:#f6f1ef;margin:32px -4vw 0;padding:26px 4vw 18px}
+footer .footlinks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 16px;border-top:0;padding:0;margin:0 0 30px}
+footer .footlinks a{color:#242424;font-size:14px;line-height:1.4;text-decoration:none;overflow-wrap:break-word}
+footer .footlinks a:hover,footer .footlinks a:focus-visible{text-decoration:underline}
+footer .footer-warning{color:#623c30;font-size:12px;font-weight:600;line-height:1.5;margin:18px 0 14px}
+footer .copyright{border-top:1px solid #aaa;padding:24px 0 2px;margin:20px 0 0;font-size:14px}
+footer .copyright a{color:#303030}
+@media(max-width:650px){footer{font-size:14px}footer > p{font-size:14px}footer .footer-legal{margin-left:-4.35vw;margin-right:-4.35vw;padding-left:4.35vw;padding-right:4.35vw}footer .footlinks{gap:21px 14px}footer .footlinks a{font-size:14px}.risk li{font-size:17px}}
+
+/* Updated mobile header and illustrated hero: brighter reference palette, readable sizing. */
+:root{--red:#d71e27;--gold:#f7c944}
+.header{background:#d71e27}
+.hero{height:215px;background:#fff8e4}
+.hero-art{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.page-title{font-size:clamp(26px,4.4vw,39px);line-height:1.18;margin-top:18px;margin-bottom:17px}
+.intro{background:#f7f7f7;font-weight:300}
+@media(max-width:650px){
+ .header{height:92px}
+ :root{--header-h:92px;--drawer-top:92px}
+ .hero{height:188px}
+ .hero-art{object-fit:cover}
+ .page-title{font-size:clamp(23px,6.2vw,29px);letter-spacing:-.4px;margin-top:19px;margin-bottom:17px}
+ .breadcrumb{margin-top:24px;font-size:16px}
+ .intro{min-height:146px;margin-top:-25px;font-size:clamp(27px,7.2vw,35px);padding-top:39px}
+ .brand{font-size:clamp(17px,4.2vw,23px)}
+}
+</style>
+</head>
+<body>
+<header class="header" id="header">
+ <a class="brand" href="https://www.wellsfargo.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Wells Fargo official home page">WELLS FARGO</small></a>
+ <div class="header-actions"><a class="signon" href="https://connect.secure.wellsfargo.com/" target="_blank" rel="noopener noreferrer" aria-label="Sign on at the official Wells Fargo website">Sign On</a><button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-controls="navDrawer" aria-expanded="false"><span class="hamburger" id="menuIcon" aria-hidden="true">☰</span><span class="menu-caption" id="menuCaption">MENU</span></button></div>
+</header>
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+<nav class="drawer" id="navDrawer" aria-label="Official Wells Fargo destination links" inert>
+ <form class="drawer-search" id="drawerSearch" role="search"><span class="glass" aria-hidden="true">⌕</span><input type="search" id="navSearch" placeholder="Search" aria-label="Filter navigation links" autocomplete="off"></form>
+ <div id="navItems">
+ <a class="nav-item selected" href="https://www.wellsfargo.com/" target="_blank" rel="noopener noreferrer">Personal</a>
+ <a class="nav-item" href="https://www.wellsfargo.com/investing/" target="_blank" rel="noopener noreferrer">Investing &amp; Wealth Management</a>
+ <a class="nav-item" href="https://www.wellsfargo.com/biz/" target="_blank" rel="noopener noreferrer">Business Banking</a>
+ <a class="nav-item" href="https://www.wellsfargo.com/com/" target="_blank" rel="noopener noreferrer">Commercial Banking</a>
+ <a class="nav-item" href="https://www.wellsfargo.com/cib/" target="_blank" rel="noopener noreferrer">Corporate &amp; Investment Banking</a>
+ <a class="nav-item" href="https://www.wellsfargo.com/about/" target="_blank" rel="noopener noreferrer">About Wells Fargo</a>
+ <a class="nav-item sub" href="https://www.wellsfargo.com/locator/" target="_blank" rel="noopener noreferrer">ATMs/Locations</a>
+ <a class="nav-item sub" href="https://www.wellsfargo.com/help/" target="_blank" rel="noopener noreferrer">Customer Service and FAQs</a>
+ <a class="nav-item sub" href="https://www.wellsfargo.com/spanish/" target="_blank" rel="noopener noreferrer">Español</a>
+ </div><div class="no-results" id="noResults">No menu items match your search.</div>
+</nav>
+<main class="wrap">
+ <div class="breadcrumb"><a href="https://www.wellsfargo.com/" target="_blank" rel="noopener noreferrer">‹ &nbsp;Personal</a></div>
+ <h1 class="page-title">Wells Fargo Customer Service</h1>
+ <div class="hero" aria-hidden="true">
+  <svg class="hero-art" viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" role="img">
+   <defs>
+    <linearGradient id="halo" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffebae"/><stop offset="1" stop-color="#fff2cb"/></linearGradient>
+    <linearGradient id="bulbGlass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0bb"/><stop offset="1" stop-color="#ffd653"/></linearGradient>
+   </defs>
+   <rect width="680" height="250" fill="#fff8e4"/>
+   <circle cx="340" cy="212" r="204" fill="url(#halo)"/>
+   <g stroke="#fff" stroke-width="5" stroke-linecap="round">
+     <path d="M340 31v-12M296 52l-10-10M383 52l10-10M280 93h-13M402 93h13"/>
+   </g>
+   <g transform="translate(305 34)">
+     <path d="M35 0c-28 0-45 22-45 47 0 20 12 31 22 43 5 6 5 14 5 20h36c0-8 1-15 7-21 10-11 20-24 20-42C80 22 63 0 35 0Z" fill="url(#bulbGlass)" stroke="#fff" stroke-width="4"/>
+     <path d="M18 112h34v11H18z" fill="#cfc8b4"/><path d="M21 123h28v7H21z" fill="#a79d8f"/><path d="M26 130h18v6H26z" fill="#9d9388"/>
+     <circle cx="35" cy="34" r="14" fill="#fff7d1" opacity=".53"/>
+   </g>
+   <g transform="translate(170 115)">
+     <path d="M4 125c2-61 21-84 69-84 49 0 71 27 74 84" fill="#a37bdb"/>
+     <path d="M43 45h57v28c-14 16-44 16-57 0Z" fill="#8e571e"/>
+     <path d="M43 4c-3-8-18-3-19 20-2 17 5 36 14 42l7-15 46-23-4-19C75-6 52-1 43 4Z" fill="#31211c"/>
+     <path d="M43 24c0-20 50-23 54 1v21c0 28-15 42-30 42-17 0-30-19-30-41Z" fill="#83511d"/>
+     <path d="M42 41c8-20 20-6 39-19 14 17 16 14 17 26-8-8-11-11-17-16-20 12-33 4-39 9" fill="#31211c"/>
+     <path d="M6 124c3-30 9-53 25-61l22 51-12 10Z" fill="#a37bdb"/>
+   </g>
+   <g transform="translate(377 116)">
+     <path d="M-12 126c3-57 18-81 68-81 50 0 70 25 75 81" fill="#653a86"/>
+     <path d="M46 49h31v29H46z" fill="#915a20"/>
+     <path d="M38 15c5-14 27-18 42-7 13 8 11 32 5 46l-7-5-39 2-5-11Z" fill="#2f2420"/>
+     <path d="M39 27c0-17 49-22 51 4l-2 23c-2 21-13 34-26 34-14 0-25-14-25-37Z" fill="#aa6c1e"/>
+     <path d="M35 26c14-2 28-11 34-17 4 12 14 11 21 21-7-21-18-27-31-26-17 0-26 7-24 22Z" fill="#2f2420"/>
+     <path d="M5 126 30 65l24 9-6 52Z" fill="#6b3488"/>
+     <rect x="73" y="75" width="11" height="11" rx="2" fill="#de3c40"/>
+   </g>
+   <g transform="translate(300 175)">
+     <rect x="0" y="0" width="83" height="71" rx="7" fill="#dedde0" stroke="#fff" stroke-width="6"/>
+     <circle cx="42" cy="37" r="12" fill="#c7c4cc"/>
+     <rect x="-11" y="68" width="105" height="7" rx="2" fill="#afadb4"/>
+   </g>
+  </svg>
+ </div>
+ <div class="intro">Connect to information<br>and support</div>
+ <section class="topics" aria-label="Customer support categories">
+  <article class="topic"><h2>Checking and savings</h2><a href="https://www.wellsfargo.com/help/checking-savings/" target="_blank" rel="noopener noreferrer">Get info</a></article>
+  <article class="topic"><h2>Online banking</h2><a href="https://www.wellsfargo.com/help/online-banking/" target="_blank" rel="noopener noreferrer">Get info</a></article>
+  <article class="topic"><h2>Mobile features</h2><a href="https://www.wellsfargo.com/help/mobile-features/" target="_blank" rel="noopener noreferrer">Get info</a></article>
+  <article class="topic"><h2>Investing and retirement</h2><a href="https://www.wellsfargoadvisors.com/why-wells-fargo/products-services/iras.htm" target="_blank" rel="noopener noreferrer">Get info</a></article>
+  <article class="topic"><h2>Credit cards</h2><a href="https://www.wellsfargo.com/help/credit-cards/" target="_blank" rel="noopener noreferrer">Get info</a></article>
+  <article class="topic"><h2>Home lending</h2><a href="https://www.wellsfargo.com/help/home-lending/" target="_blank" rel="noopener noreferrer">Get info</a></article>
+  <article class="topic"><h2>Loans</h2><a href="https://www.wellsfargo.com/help/loans/" target="_blank" rel="noopener noreferrer">Get info</a></article>
+  <article class="topic"><h2>Security and fraud</h2><a href="https://www.wellsfargo.com/privacy-security/fraud/security-tools-and-options/" target="_blank" rel="noopener noreferrer">Get info</a></article>
+ </section>
+ <section class="info-section fargo" aria-labelledby="fargoTitle">
+ <div class="fargo-visual" aria-hidden="true">
+  <div class="mock-phone one"><div class="phone-speaker"></div><div class="phone-head">Fargo assistant</div><div class="phone-input">Type or say something</div><div class="phone-question">What did I spend last month?</div><div class="phone-question">What did I spend on groceries?</div><div class="phone-question">How can Fargo help?</div></div>
+  <div class="mock-phone two"><div class="phone-speaker"></div><div class="phone-head">Here's insights into your spending</div><div class="phone-chart"><span>Spending</span></div><div class="phone-question">Shopping</div><div class="phone-question">Food and drink</div><div class="phone-question">Bills and utilities</div></div>
+ </div>
+ <div class="fargo-content">
+  <h2 id="fargoTitle">Just ask Fargo<sup>®</sup></h2>
+  <p>Your virtual assistant in the mobile app is always ready to help. Get answers, insights, and shortcuts with Fargo<sup>1</sup>.</p>
+  <ul class="fargo-prompts"><li>Show me my Amazon purchases.</li><li>What’s my routing number?</li><li>Do I have any pending transactions?</li></ul>
+  <a class="fargo-button" href="https://sites.wf.com/fargo/" target="_blank" rel="noopener noreferrer" aria-label="Meet Fargo on the official Wells Fargo website">Meet Fargo</a>
+ </div>
+</section>
+ <section class="info-section connections" aria-labelledby="connectionsTitle">
+  <div class="connections-heading"><span class="section-gold-line" aria-hidden="true"></span><h2 id="connectionsTitle">Other ways to connect<br class="mobile-only"> with us</h2></div>
+  <div class="connections-grid">
+   <article class="connection-card">
+    <div class="connection-image" aria-hidden="true"><svg viewBox="0 0 200 175" width="185" height="160" role="img"><path d="M100 8c-23 0-41 18-41 41 0 28 41 78 41 78s41-50 41-78c0-23-18-41-41-41z" fill="#ffcb32"/><circle cx="100" cy="49" r="19" fill="#fff"/><path d="M35 109h130v45H35z" fill="#ff8779"/><path d="M50 99h100v17H50z" fill="#ffab92"/><path d="M73 88h54v16H73z" fill="#ffccb3"/><rect x="50" y="124" width="30" height="15" fill="#ffd349"/><rect x="120" y="124" width="30" height="15" fill="#ffd349"/><rect x="91" y="131" width="18" height="23" fill="#ffd349"/></svg></div>
+    <h3>Find a Wells Fargo bank</h3><p>Search our nationwide ATMs and branches.</p><a href="https://locations.wellsfargo.com/" target="_blank" rel="noopener noreferrer">See what’s near you</a>
+   </article>
+   <article class="connection-card">
+    <div class="connection-image" aria-hidden="true"><svg viewBox="0 0 200 175" width="185" height="160" role="img"><rect x="35" y="27" width="130" height="118" rx="16" fill="#ff9984"/><rect x="35" y="45" width="130" height="98" rx="12" fill="#ffc2a2"/><path d="M35 51v-14a10 10 0 0 1 10-10h110a10 10 0 0 1 10 10v14z" fill="#ff8577"/><rect x="59" y="11" width="12" height="34" rx="6" fill="#ffca35"/><rect x="128" y="11" width="12" height="34" rx="6" fill="#ffca35"/><g fill="#fb897d"><circle cx="63" cy="78" r="11"/><circle cx="100" cy="78" r="11"/><circle cx="137" cy="78" r="11"/><circle cx="63" cy="109" r="11"/><circle cx="100" cy="109" r="11"/><circle cx="137" cy="109" r="11"/></g><circle cx="143" cy="129" r="25" fill="#ffcf42" stroke="white" stroke-width="4"/><circle cx="143" cy="122" r="9" fill="#f78c7a"/><path d="M125 143c3-9 10-13 18-13s15 4 18 13" fill="#f78c7a"/></svg></div>
+    <h3>Make an appointment</h3><p>Connect with a Wells Fargo banker to get personalized help.</p><a href="https://appointments.wellsfargo.com/" target="_blank" rel="noopener noreferrer">Schedule online</a>
+   </article>
+   <article class="connection-card">
+    <div class="connection-image" aria-hidden="true"><svg viewBox="0 0 200 175" width="185" height="160" role="img"><rect x="72" y="8" width="57" height="144" rx="13" fill="#ff967d"/><rect x="77" y="16" width="47" height="116" rx="6" fill="#ffbc9d"/><path d="M88 101l25-28m-25 12l25-28" stroke="#fff2e7" stroke-width="5" stroke-linecap="round"/><rect x="93" y="137" width="17" height="5" rx="2.5" fill="#ffe7c7"/><g fill="none" stroke="#ffc62f" stroke-width="5" stroke-linecap="round"><path d="M57 48q-22 23 0 49"/><path d="M44 34q-33 39 0 77"/><path d="M143 48q22 23 0 49"/><path d="M156 34q33 39 0 77"/></g></svg></div>
+    <h3>Give us a call</h3><p>Find the right Wells Fargo phone number.</p><a href="https://www.wellsfargo.com/help/contact-us/" target="_blank" rel="noopener noreferrer">Call us</a>
+   </article>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="risk"><h3>Investment and Insurance Products are:</h3><ul><li>Not Insured by the FDIC or Any Federal Government Agency</li><li>Not a Deposit or Other Obligation of, or Guaranteed by, the Bank or Any Bank Affiliate</li><li>Subject to Investment Risks, Including Possible Loss of the Principal Amount Invested</li></ul></div>
+ <p>Investment products and services are offered through Wells Fargo Advisors, a trade name of Wells Fargo Clearing Services, LLC and Wells Fargo Advisors Financial Network, LLC, separate registered broker-dealers and non-bank affiliates of Wells Fargo &amp; Company, and Members <a href="https://www.sipc.org/" target="_blank" rel="noopener noreferrer">SIPC</a>. (Wells Fargo has provided this link but does not control or endorse the website and is not responsible for the content, links, privacy policy, or security policy of the website.)..</p>
+ <div class="feedback">How was your experience? <a href="https://www.wellsfargo.com/help/" target="_blank" rel="noopener noreferrer">Give us feedback.</a></div>
+ <p class="footnote">Availability may be affected by your mobile carrier's coverage area. Your mobile carrier's message and data rates may apply. Fargo is only available on smartphone versions of the Wells Fargo Mobile® app.</p>
+ <p>Deposit products offered by Wells Fargo Bank, N.A. Member FDIC.</p>
+ <p class="reference-id">PM-09302027-5349017</p>
+ <p class="reference-id">DT2-09302027-18-8849500-1.1</p>
+ <div class="footer-legal"><div class="footlinks">
+  <a href="https://www.wellsfargo.com/privacy-security/" target="_blank" rel="noopener noreferrer">Privacy, Cookies, Security &amp; Legal</a>
+  <a href="https://www.wellsfargo.com/privacy-security/" target="_blank" rel="noopener noreferrer">Do Not Sell or Share My Personal Information</a>
+  <a href="https://www.wellsfargo.com/privacy-security/notice-of-data-collection/" target="_blank" rel="noopener noreferrer">Notice of Data Collection</a>
+  <a href="https://www.wellsfargo.com/privacy-security/" target="_blank" rel="noopener noreferrer">General Terms of Use</a>
+  <a href="https://www.wellsfargo.com/privacy-security/fraud/" target="_blank" rel="noopener noreferrer">Report Fraud</a>
+  <a href="https://www.wellsfargo.com/sitemap/" target="_blank" rel="noopener noreferrer">Sitemap</a>
+  <a href="https://www.wellsfargo.com/" target="_blank" rel="noopener noreferrer">Home</a>
+  <a href="https://www.wellsfargo.com/about/" target="_blank" rel="noopener noreferrer">About Wells Fargo</a>
+  <a href="https://www.wellsfargo.com/about/careers/" target="_blank" rel="noopener noreferrer">Careers</a>
+  <a href="https://www.wellsfargo.com/about/" target="_blank" rel="noopener noreferrer">Inclusion and Accessibility</a>
+ </div>
+ <p class="copyright">© © 1999 - 2026 Wells Fargo. NMLSR ID 399801 <a href="https://www.wellsfargo.com/" target="_blank" rel="noopener noreferrer">Official website</a>.</p>
+ </div>
+</footer>
+<script>
+(function(){
+ 'use strict';
+ const toggle=document.getElementById('menuToggle');
+ const drawer=document.getElementById('navDrawer');
+ const scrim=document.getElementById('scrim');
+ const icon=document.getElementById('menuIcon');
+ const caption=document.getElementById('menuCaption');
+ const input=document.getElementById('navSearch');
+ const navItems=[...document.querySelectorAll('#navItems a')];
+ const noResults=document.getElementById('noResults');
+ function syncDrawerTop(){
+  const h=document.getElementById('header');
+  document.documentElement.style.setProperty('--drawer-top',Math.max(0,Math.ceil(h.getBoundingClientRect().bottom))+'px');
+ }
+ function setMenu(open){
+  syncDrawerTop();
+  document.body.classList.toggle('menu-open',open);
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');
+  icon.textContent=open?'×':'☰';
+  caption.textContent=open?'CLOSE':'MENU';
+  drawer.inert=!open;
+  if(open){input.focus({preventScroll:true})}else{input.value='';filterMenu();toggle.focus({preventScroll:true})}
+ }
+ function filterMenu(){let visible=0;const term=input.value.trim().toLowerCase();navItems.forEach(a=>{const yes=a.textContent.toLowerCase().includes(term);a.hidden=!yes;if(yes)visible++});noResults.style.display=visible?'none':'block'}
+ toggle.addEventListener('click',()=>setMenu(!document.body.classList.contains('menu-open')));
+ scrim.addEventListener('click',()=>setMenu(false));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('menu-open'))setMenu(false)});
+ window.addEventListener('resize',syncDrawerTop);
+ window.addEventListener('scroll',()=>{if(document.body.classList.contains('menu-open'))syncDrawerTop()},{passive:true});
+ syncDrawerTop();
+ input.addEventListener('input',filterMenu);
+ document.getElementById('drawerSearch').addEventListener('submit',e=>e.preventDefault());
+ navItems.forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+})();
+</script>
+</body>
+</html>
